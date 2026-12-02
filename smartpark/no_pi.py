@@ -13,7 +13,8 @@ from typing import Iterable
 import mocks
 
 # ------------------------------------------------------------------------------------#
-# You don't need to understand how to implement this class.                           #
+# You don't need to understand how to implement this class.
+# #
 # ------------------------------------------------------------------------------------#
 
 
@@ -85,7 +86,7 @@ class CarParkDisplay:
         updater.start()
         self.window.show()
         self._provider=None
-    
+
     @property
     def data_provider(self):
         return self._provider
@@ -104,7 +105,8 @@ class CarParkDisplay:
 
     def check_updates(self):
         while True:
-            # TODO: This timer is pretty janky! Can you provide some kind of signal from your code
+            # TODO: This timer is pretty janky! Can you provide some kind of
+            # signal from your code
             # to update the display?
             time.sleep(1)
             # When you get an update, refresh the display.
@@ -146,7 +148,7 @@ class CarDetectorWindow:
             self.root,font=('Arial', 20),textvariable=self.plate_var
         )
         self.plate_box.grid(padx=10, pady=5,column=1,row=3)
-    
+
     @property
     def current_license(self):
         return self.plate_var.get()

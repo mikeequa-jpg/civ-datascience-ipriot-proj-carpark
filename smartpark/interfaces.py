@@ -8,10 +8,10 @@ import abc
 
 class CarparkSensorListener(abc.ABC):
     '''
-    Your carpark management class should "implement" this abstract type (that is, 
+    Your carpark management class should "implement" this abstract type (that is,
     make a new class that inherits from this one, just like this class inherits
     from abc.ABC). When you hit the car in/out buttons or change the temperature,
-    Your code should respond accordingly. See an example below! 
+    Your code should respond accordingly. See an example below!
     '''
     @abc.abstractmethod
     def incoming_car(self,license_plate):
@@ -50,4 +50,3 @@ class CarparkDataProvider(abc.ABC):
     @abc.abstractmethod
     def current_time(self):
         pass
-
